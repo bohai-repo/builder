@@ -96,9 +96,20 @@ deepseek-harness-web/
 
 1. 编辑 `dsh/plugins.txt`（每行一个源）
 2. 重新构建镜像
-3. 清掉旧 profile 后重启，让入口脚本再次从镜像拷入：
+
+### 升级环境
+
+将原有环境的重要数据进行备份
+
 ```shell
 mv /app/dsh-web/home/.dsh/profiles/web /app/dsh-web/home/.dsh/profiles/web.bak.$(date +%Y%m%d%H%M%S)
+```
+
+重新启动dsh-web容器
+
+恢复`cordis.patch.yml`配置
+
+```shell
 ```
 
 说明：
