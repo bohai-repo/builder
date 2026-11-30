@@ -52,7 +52,7 @@ ENV DEBIAN_FRONTEND=noninteractive \
     DSH_TELEMETRY_DISABLED=1 \
     npm_config_update_notifier=false
 
-ARG NODE_VERSION=24.11.1
+ARG NODE_VERSION=26.13.1
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \
