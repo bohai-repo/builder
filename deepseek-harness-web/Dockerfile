@@ -17,6 +17,7 @@ RUN apt-get update \
       curl \
       git \
       xz-utils \
+      libatomic1 \
     && ARCH="$(dpkg --print-architecture)" \
     && case "$ARCH" in \
          amd64) NODE_ARCH=x64 ;; \
@@ -66,6 +67,7 @@ RUN apt-get update \
       python3 \
       tar \
       xz-utils \
+      libatomic1 \
     && ARCH="$(dpkg --print-architecture)" \
     && case "$ARCH" in \
          amd64) NODE_ARCH=x64 ;; \
