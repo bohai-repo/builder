@@ -9,7 +9,7 @@ ENV DEBIAN_FRONTEND=noninteractive \
     npm_config_update_notifier=false
 
 ARG NODE_VERSION=26.13.1
-ARG DSH_VERSION=0.2.3-alpha.3
+ARG DSH_VERSION=0.2.3-alpha.4
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \

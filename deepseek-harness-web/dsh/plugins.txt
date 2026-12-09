@@ -2,9 +2,7 @@
 # 示例：
 # dsh-plugin-wallpaper-engine
 # github:owner/repo#main
-dsh-vault
-dsh-messager
-ds-bot@^0.4.3
+ds-bot@^0.4.8
 dsh-jenkins-panel
 github:fishquito7/dsh-skill-mcp-panel
 github:yaobohai/dsh-argocd
