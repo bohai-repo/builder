@@ -30,6 +30,11 @@ packages:
 
 nodeLinker: hoisted
 autoInstallPeers: false
+allowBuilds:
+  '@deepseek-ai/dsh-subprocess-local': false
+  koffi: false
+  node-pty: false
+  protobufjs: false
 YAML
 
 add_plugin() {
