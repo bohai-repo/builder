@@ -6,10 +6,6 @@ ds-bot@v0.4.15
 dsh-jenkins-panel
 github:fishquito7/dsh-skill-mcp-panel
 github:yaobohai/dsh-argocd
-github:shaowenchen/dsh-tasks
-github:shaowenchen/dsh-files
 github:shaowenchen/dsh-ssh
-github:shaowenchen/dsh-hermes-agent
-github:shaowenchen/dsh-perf
 @xmanrui/dsh-im
 @islibaodong/dsh-login@0.3.24
