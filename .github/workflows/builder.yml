@@ -368,4 +368,4 @@ jobs:
           export NOTICE_MAIL=${{ secrets.NOTICE_MAIL }}
           export NOTICE_WECHAT=false               
           docker login --username=${{ secrets.ALIYUN_USERNAME }} --password=${{ secrets.ALIYUN_PASSWORD }} ${build_repo_addr}
-          /bin/bash build.sh deepseek-harness-web deepseek-harness-web v0.4.1-alpha.1
+          /bin/bash build.sh deepseek-harness-web deepseek-harness-web v0.3.0-rc.5
