@@ -27,6 +27,7 @@ RUN apt-get update \
     && curl -fsSL "https://nodejs.org/dist/v${NODE_VERSION}/node-v${NODE_VERSION}-linux-${NODE_ARCH}.tar.xz" \
          | tar -xJ -C /usr/local --strip-components=1 \
     && npm install -g pnpm "@deepseek-ai/dsh@${DSH_VERSION}" --omit=dev \
+    && npx playwright-core install --with-deps chromium \
     && rm -rf /var/lib/apt/lists/* /root/.npm /tmp/*
 
 COPY dsh/plugins.txt /opt/dsh-web/plugins.txt
