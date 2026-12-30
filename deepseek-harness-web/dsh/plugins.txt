@@ -7,5 +7,4 @@ dsh-jenkins-panel
 github:fishquito7/dsh-skill-mcp-panel
 github:yaobohai/dsh-argocd
 github:shaowenchen/dsh-ssh
-@xmanrui/dsh-im
 @islibaodong/dsh-login@0.3.24
